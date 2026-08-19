@@ -131,7 +131,7 @@ function Education() {
     organization: "CSU Chico",
     period: "2022 - 2024",
     description: "Served as Instructional Student Assistant, providing valuable support to the Physics, Math, Earth and Environmental Sciences, and Computer Science departments.",
-    tags: ["PHYS 202B", "CSCI 411", "ERTH 440"]
+    tags: ["PHYS 202B", "CSCI 411", "ERTH 440", "MATH 121"]
   },
   {
     title: "High School Geometry Teacher",
