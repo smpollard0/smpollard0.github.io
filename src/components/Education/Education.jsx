@@ -9,7 +9,7 @@ function Education() {
         {
           degree: "Ph.D. in Applied Mathematics",
           year: "Expected 2030",
-          details: "Advisor: Robert Guy & Harishankar Manikantan",
+          details: "Advisor: TBD",
           borderColor: "border-blue-500"
         }
       ]
@@ -53,7 +53,7 @@ function Education() {
       organization: "UC Davis - Department of Mathematics",
       period: "2025 - Present",
       description: "Was a TA for the listed classes",
-      tags: ["F25: MAT21A", "W26: MAT21B", "S26: MAT17C"]
+      tags: ["F25: MAT21A", "W26: MAT21B", "S26: MAT17C", "F26: MAT21B", "F26: MAT128C", "W27: MAT22A"]
     },
     {
       title: "Physics Department Student Assistant",
